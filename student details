@@ -1,0 +1,13 @@
+student = {
+    "name": "Lakshmi",
+    "age": 19,
+    "course": "AI & Data Science"
+}
+
+student["college"] = "Bharath"
+student["year"] = "2nd year"
+
+for key, value in student.items():
+    print(key, ":", value)
+
+print("Updated Dictionary:", student)
